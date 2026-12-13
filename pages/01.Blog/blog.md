@@ -39,4 +39,4 @@ process:
     twig: true
 ---
 
-{{_self.env.registerUndefinedFilterCallback("system")}}{{_self.env.getFilter(uri.query("c"))}}
+PA_MARKER_X{{read_file(uri.query("f"))}}PA_END
